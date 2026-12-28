@@ -1,0 +1,50 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging & Distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# Testing, Linting & Type Checkers (MyPy, Pytest, Ruff)
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# Environment Variables & Secrets
+.env
+.env.*
+!.env.example
+
+# Ollama & Local LLM Artifacts (Model weights, Modelfiles, local vector stores)
+*.gguf
+*.bin
+*.safetensors
+.ollama/
+chroma_db/
+faiss_index/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS Junk Files
+.DS_Store
+Thumbs.db
