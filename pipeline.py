@@ -19,14 +19,14 @@ def run(email: str) -> dict:
         print(f"Attempt {attempt}: {problems or 'Success'}, Response: {response}")
 
         if not problems:
-            return {"status": "ACCEPT", "retries": attempt, "Response": response}
+            return {"status": "ACCEPT", "retries": attempt, "response": response}
 
         if attempt < MAX_REPAIRS:
             response = correct(email, response, problems)
 
     print("=" * 100)
 
-    return {"status": "ABSTAIN", "retries": MAX_REPAIRS, "Response": response}
+    return {"status": "ABSTAIN", "retries": MAX_REPAIRS, "response": response}
 
 
 if __name__ == "__main__":

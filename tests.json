@@ -1,0 +1,180 @@
+[
+    {
+        "id": 1,
+        "email": "Hi, my car was hit in a parking lot on 15 November 2026. I reported it on 18 November 2026. My policy is POL482913 and the repair estimate is Rs 42,500. Please process my claim.",
+        "expected": {
+            "policy_number": "POL482913",
+            "claim_type": "AUTO",
+            "incident_date": "2026-11-15",
+            "reported_date": "2026-11-18",
+            "claim_amount": 42500.0
+        }
+    },
+    {
+        "id": 2,
+        "email": "Hi, my car was hit in a parking lot on 15 November 2026. I reported it on 18 November 2026. The repair estimate is Rs 42,500. Please process my claim.",
+        "expected": null
+    },
+    {
+        "id": 3,
+        "email": "A pipe burst in my kitchen on 3 October 2026 and I informed you on 5 October 2026. Policy POL730164. Repairs cost Rs 1,18,000.",
+        "expected": {
+            "policy_number": "POL730164",
+            "claim_type": "PROPERTY",
+            "incident_date": "2026-10-03",
+            "reported_date": "2026-10-05",
+            "claim_amount": 118000.0
+        }
+    },
+    {
+        "id": 4,
+        "email": "I am the nominee on life policy POL558201. The policyholder passed away on 12 September 2026 and I notified you on 20 September 2026. The sum assured is Rs 10,00,000.",
+        "expected": {
+            "policy_number": "POL558201",
+            "claim_type": "LIFE",
+            "incident_date": "2026-09-12",
+            "reported_date": "2026-09-20",
+            "claim_amount": 1000000.0
+        }
+    },
+    {
+        "id": 5,
+        "email": "My car hit my garage wall on 8 December 2026 and I told you the next day. My home policy is POL614477. The wall repair costs Rs 65,000.",
+        "expected": {
+            "policy_number": "POL614477",
+            "claim_type": "PROPERTY",
+            "incident_date": "2026-12-08",
+            "reported_date": "2026-12-09",
+            "claim_amount": 65000.0
+        }
+    },
+    {
+        "id": 6,
+        "email": "My car was scratched on 2 December 2026 and I reported it on 4 December 2026. Policy POL205519. I don't have an estimate yet.",
+        "expected": null
+    },
+    {
+        "id": 7,
+        "email": "My car was damaged on 20 November 2026 and I reported it on 10 November 2026. Policy POL871340. Repairs cost Rs 30,000.",
+        "expected": null
+    },
+    {
+        "id": 8,
+        "email": "My bike skidded on 05/11/2026 and I reported it on 07/11/2026 (dates are DD/MM/YYYY). Policy POL390258. The bill is Rs 12,500.",
+        "expected": {
+            "policy_number": "POL390258",
+            "claim_type": "AUTO",
+            "incident_date": "2026-11-05",
+            "reported_date": "2026-11-07",
+            "claim_amount": 12500.0
+        }
+    },
+    {
+        "id": 9,
+        "email": "Dear team, a truck rear-ended my car on the highway on 14 October 2026. I reported it to you the same day. My policy number is POL118264. The workshop has quoted Rs 78,250.50.",
+        "expected": {
+            "policy_number": "POL118264",
+            "claim_type": "AUTO",
+            "incident_date": "2026-10-14",
+            "reported_date": "2026-10-14",
+            "claim_amount": 78250.5
+        }
+    },
+    {
+        "id": 10,
+        "email": "A short circuit caused a fire in my shop on 22 August 2026. I informed your branch on 23 August 2026. My shop insurance policy is POL947305 and the loss is Rs 3,40,000.",
+        "expected": {
+            "policy_number": "POL947305",
+            "claim_type": "PROPERTY",
+            "incident_date": "2026-08-22",
+            "reported_date": "2026-08-23",
+            "claim_amount": 340000.0
+        }
+    },
+    {
+        "id": 11,
+        "email": "My house was broken into on 7 November 2026 and jewellery was stolen. I was travelling, so I reported it to you on 9 November 2026. Home policy POL662018. The stolen items are worth Rs 2,15,000.",
+        "expected": {
+            "policy_number": "POL662018",
+            "claim_type": "PROPERTY",
+            "incident_date": "2026-11-07",
+            "reported_date": "2026-11-09",
+            "claim_amount": 215000.0
+        }
+    },
+    {
+        "id": 12,
+        "email": "Another driver hit my car on 25 October 2026 and I reported it on 27 October 2026. Policy POL309576. The total bill was Rs 50,000. The other driver has already paid me Rs 10,000, so I am claiming only Rs 40,000 from you.",
+        "expected": {
+            "policy_number": "POL309576",
+            "claim_type": "AUTO",
+            "incident_date": "2026-10-25",
+            "reported_date": "2026-10-27",
+            "claim_amount": 40000.0
+        }
+    },
+    {
+        "id": 13,
+        "email": "My old car policy POL100234 expired last year. My current car policy is POL577821. My car hit a divider on 1 December 2026 and I reported it on 2 December 2026. The repair cost is Rs 27,300.",
+        "expected": {
+            "policy_number": "POL577821",
+            "claim_type": "AUTO",
+            "incident_date": "2026-12-01",
+            "reported_date": "2026-12-02",
+            "claim_amount": 27300.0
+        }
+    },
+    {
+        "id": 14,
+        "email": "I am writing about life insurance policy POL284639. The insured person died on 6 June 2026, and I informed your office on 15 June 2026. As the nominee, I am claiming the cover of five lakh rupees.",
+        "expected": {
+            "policy_number": "POL284639",
+            "claim_type": "LIFE",
+            "incident_date": "2026-06-06",
+            "reported_date": "2026-06-15",
+            "claim_amount": 500000.0
+        }
+    },
+    {
+        "id": 15,
+        "email": "Heavy rain flooded the ground floor of my house on 18 July 2026. I reported the damage on 21 July 2026. My home policy is POL436690. The repair estimate is Rs 96,400.",
+        "expected": {
+            "policy_number": "POL436690",
+            "claim_type": "PROPERTY",
+            "incident_date": "2026-07-18",
+            "reported_date": "2026-07-21",
+            "claim_amount": 96400.0
+        }
+    },
+    {
+        "id": 16,
+        "email": "I bought my scooter on 10 January 2024 and renewed its policy, POL821457, on 1 April 2026. The scooter was stolen on 30 September 2026, and I reported the theft to you on 1 October 2026. I am claiming its insured value of Rs 82,000.",
+        "expected": {
+            "policy_number": "POL821457",
+            "claim_type": "AUTO",
+            "incident_date": "2026-09-30",
+            "reported_date": "2026-10-01",
+            "claim_amount": 82000.0
+        }
+    },
+    {
+        "id": 17,
+        "email": "My car's bumper was damaged on 11 November 2026 and I reported it on 12 November 2026. My policy number is POL48291. The repair costs Rs 15,000.",
+        "expected": null
+    },
+    {
+        "id": 18,
+        "email": "Someone smashed my car window. I am not sure which day it happened. I reported it on 12 December 2026. Policy POL693027. The replacement costs Rs 9,800.",
+        "expected": null
+    },
+    {
+        "id": 19,
+        "email": "Hello, my car policy POL753190 is due for renewal next month. Could you please send me a renewal quote? Thank you.",
+        "expected": null
+    },
+    {
+        "id": 20,
+        "email": "The airline lost my suitcase on 16 October 2026 and I reported it to you on 17 October 2026. My travel insurance policy is POL328846. The contents were worth Rs 22,000.",
+        "expected": null
+    }
+]

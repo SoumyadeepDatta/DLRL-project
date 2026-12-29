@@ -7,6 +7,9 @@ def correct(email: str, bad_json: str, problems: list) -> str:
     prompt = f"""
     Your earlier response had mistakes. Fix them.
 
+    DO NOT GIVE ANY REASONING OR EXPLANATION. JUST THE JSON FORMAT.
+    ONLY JSON FORMAT IS ALLOWED FOR YOUR ENTIRE RESPONSE.
+
     Original email:
     {email}
 
@@ -25,11 +28,11 @@ def correct(email: str, bad_json: str, problems: list) -> str:
     - reported_date:	a date	when the incident was reported (Date format: YYYY-MM-DD)
     - claim_amount: 	the amount of currency requested for the damage caused by the incident (floating point value E.g. 1234.56)
 
-    Reply in strict JSON format only. No explanation.
+    YOUR RESPONSE IN JSON FORMAT SHOULD NOT CONTAIN ANY FIELDS OTHER THAN THESE.
 
     If a detail is not in the email, use null. Do not guess.
 
-    For problems marked as whole_claim, check the date order and that the JSON is valid.
+    For problems marked as whole_claim, check the date order and if the JSON is valid according to the provided rules. 
 
     Example JSON response format:
     {{
