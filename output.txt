@@ -1,0 +1,390 @@
+====================================================================================================
+TEST CASE LOADED SUCCESSFULLY
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL482913",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-11-18",
+    "claim_amount": 42500.0
+}
+====================================================================================================
+ID: 1	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL123456",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-11-18",
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'policy_number', 'problem': 'Not found in the email. Use null if it is missing.'}], Response: {
+    "policy_number": "POL123456",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-11-18",
+    "claim_amount": 42500.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'policy_number', 'problem': 'Not found in the email. Use null if it is missing.'}], Response: {
+    "policy_number": "POL123456",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-11-18",
+    "claim_amount": 42500.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'policy_number', 'problem': 'Not found in the email. Use null if it is missing.'}], Response: {
+    "policy_number": "POL123456",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-11-18",
+    "claim_amount": 42500.0
+}
+====================================================================================================
+====================================================================================================
+ID: 2	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL730164",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-10-03",
+    "reported_date": "2026-10-05",
+    "claim_amount": 118000.0
+}
+====================================================================================================
+ID: 3	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL558201",
+    "claim_type": "LIFE",
+    "incident_date": "2026-09-12",
+    "reported_date": "2026-09-20",
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: Success, Response: {
+    "policy_number": "POL558201",
+    "claim_type": "LIFE",
+    "incident_date": "2026-09-12",
+    "reported_date": "2026-09-20",
+    "claim_amount": 1000000.0
+}
+====================================================================================================
+ID: 4	Status: ACCEPT	Retries: 1
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL614477",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-12-08",
+    "reported_date": "2026-12-09",
+    "claim_amount": 65000.0
+}
+====================================================================================================
+ID: 5	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL205519",
+    "claim_type": "AUTO",
+    "incident_date": "2026-12-02",
+    "reported_date": "2026-12-04",
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL205519",
+    "claim_type": "AUTO",
+    "incident_date": "2026-12-02",
+    "reported_date": "2026-12-04",
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL205519",
+    "claim_type": "AUTO",
+    "incident_date": "2026-12-02",
+    "reported_date": "2026-12-04",
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL205519",
+    "claim_type": "AUTO",
+    "incident_date": "2026-12-02",
+    "reported_date": "2026-12-04",
+    "claim_amount": null
+}
+====================================================================================================
+====================================================================================================
+ID: 6	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'whole_claim', 'problem': 'Value error, incident_date must be on or before reported_date'}], Response: {
+    "policy_number": "POL871340",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-20",
+    "reported_date": "2026-11-10",
+    "claim_amount": 30000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'whole_claim', 'problem': 'Value error, incident_date must be on or before reported_date'}], Response: {
+    "policy_number": "POL871340",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-20",
+    "reported_date": "2026-11-10",
+    "claim_amount": 30000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'whole_claim', 'problem': 'Value error, incident_date must be on or before reported_date'}], Response: {
+    "policy_number": "POL871340",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-20",
+    "reported_date": "2026-11-10",
+    "claim_amount": 30000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'whole_claim', 'problem': 'Value error, incident_date must be on or before reported_date'}], Response: {
+    "policy_number": "POL871340",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-20",
+    "reported_date": "2026-11-10",
+    "claim_amount": 30000.0
+}
+====================================================================================================
+====================================================================================================
+ID: 7	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL390258",
+    "claim_type": "AUTO",
+    "incident_date": "2026-05-11",
+    "reported_date": "2026-07-11",
+    "claim_amount": 12500.0
+}
+====================================================================================================
+ID: 8	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL118264",
+    "claim_type": "AUTO",
+    "incident_date": "2026-10-14",
+    "reported_date": "2026-10-14",
+    "claim_amount": 78250.5
+}
+====================================================================================================
+ID: 9	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL947305",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-08-22",
+    "reported_date": "2026-08-23",
+    "claim_amount": 340000.0
+}
+====================================================================================================
+ID: 10	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL662018",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-11-07",
+    "reported_date": "2026-11-09",
+    "claim_amount": 215000.0
+}
+====================================================================================================
+ID: 11	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL309576",
+    "claim_type": "AUTO",
+    "incident_date": "2026-10-25",
+    "reported_date": "2026-10-27",
+    "claim_amount": 40000.0
+}
+====================================================================================================
+ID: 12	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL577821",
+    "claim_type": "AUTO",
+    "incident_date": "2026-12-01",
+    "reported_date": "2026-12-02",
+    "claim_amount": 27300.0
+}
+====================================================================================================
+ID: 13	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL284639",
+    "claim_type": "LIFE",
+    "incident_date": "2026-06-06",
+    "reported_date": "2026-06-15",
+    "claim_amount": 500000.00
+}
+====================================================================================================
+ID: 14	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL436690",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-07-18",
+    "reported_date": "2026-07-21",
+    "claim_amount": 96400.0
+}
+====================================================================================================
+ID: 15	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL821457",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-09-30",
+    "reported_date": "2026-10-01",
+    "claim_amount": 82000.0
+}
+====================================================================================================
+ID: 16	Status: ACCEPT	Retries: 0
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'policy_number', 'problem': "String should match pattern '^POL\\d{6}$'"}], Response: {
+    "policy_number": "POL48291",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-15",
+    "reported_date": "2026-12-01",
+    "claim_amount": 15000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'policy_number', 'problem': "String should match pattern '^POL\\d{6}$'"}], Response: {
+    "policy_number": "POL48291",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-11",
+    "reported_date": "2026-11-12",
+    "claim_amount": 15000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'policy_number', 'problem': "String should match pattern '^POL\\d{6}$'"}], Response: {
+    "policy_number": "POL48291",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-11",
+    "reported_date": "2026-11-12",
+    "claim_amount": 15000.0
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'policy_number', 'problem': "String should match pattern '^POL\\d{6}$'"}], Response: {
+    "policy_number": "POL48291",
+    "claim_type": "AUTO",
+    "incident_date": "2026-11-11",
+    "reported_date": "2026-11-12",
+    "claim_amount": 15000.0
+}
+====================================================================================================
+====================================================================================================
+ID: 17	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'incident_date', 'problem': 'Input should be a valid date'}], Response: {
+    "policy_number": "POL693027",
+    "claim_type": "PROPERTY",
+    "incident_date": null,
+    "reported_date": "2026-12-01",
+    "claim_amount": 9800.00
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'incident_date', 'problem': 'Input should be a valid date'}], Response: {
+    "policy_number": "POL693027",
+    "claim_type": "PROPERTY",
+    "incident_date": null,
+    "reported_date": "2026-12-12",
+    "claim_amount": 9800.00
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'incident_date', 'problem': 'Input should be a valid date'}], Response: {
+    "policy_number": "POL693027",
+    "claim_type": "PROPERTY",
+    "incident_date": null,
+    "reported_date": "2026-12-12",
+    "claim_amount": 9800.00
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'incident_date', 'problem': 'Input should be a valid date'}], Response: {
+    "policy_number": "POL693027",
+    "claim_type": "PROPERTY",
+    "incident_date": null,
+    "reported_date": "2026-12-12",
+    "claim_amount": 9800.00
+}
+====================================================================================================
+====================================================================================================
+ID: 18	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: [{'location': 'claim_type', 'problem': "Input should be 'PROPERTY', 'AUTO' or 'LIFE'"}, {'location': 'incident_date', 'problem': 'Input should be a valid date'}, {'location': 'reported_date', 'problem': 'Input should be a valid date'}, {'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL753190",
+    "claim_type": null,
+    "incident_date": null,
+    "reported_date": null,
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 1: [{'location': 'claim_type', 'problem': "Input should be 'PROPERTY', 'AUTO' or 'LIFE'"}, {'location': 'incident_date', 'problem': 'Input should be a valid date'}, {'location': 'reported_date', 'problem': 'Input should be a valid date'}, {'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL753190",
+    "claim_type": null,
+    "incident_date": null,
+    "reported_date": null,
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 2: [{'location': 'claim_type', 'problem': "Input should be 'PROPERTY', 'AUTO' or 'LIFE'"}, {'location': 'incident_date', 'problem': 'Input should be a valid date'}, {'location': 'reported_date', 'problem': 'Input should be a valid date'}, {'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL753190",
+    "claim_type": null,
+    "incident_date": null,
+    "reported_date": null,
+    "claim_amount": null
+}
+----------------------------------------------------------------------------------------------------
+Attempt 3: [{'location': 'claim_type', 'problem': "Input should be 'PROPERTY', 'AUTO' or 'LIFE'"}, {'location': 'incident_date', 'problem': 'Input should be a valid date'}, {'location': 'reported_date', 'problem': 'Input should be a valid date'}, {'location': 'claim_amount', 'problem': 'Input should be a valid number'}], Response: {
+    "policy_number": "POL753190",
+    "claim_type": null,
+    "incident_date": null,
+    "reported_date": null,
+    "claim_amount": null
+}
+====================================================================================================
+====================================================================================================
+ID: 19	Status: ABSTAIN	Retries: 3
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+Attempt 0: Success, Response: {
+    "policy_number": "POL328846",
+    "claim_type": "PROPERTY",
+    "incident_date": "2026-10-16",
+    "reported_date": "2026-10-17",
+    "claim_amount": 22000.0
+}
+====================================================================================================
+ID: 20	Status: ACCEPT	Retries: 0
+
+
+====================================================================================================
+Total test cases: 20
+Correct Accepts: 11
+Incorrect Accepts: 3
+Accepted on First Try: 12
+Accepted After Repair: 1
+Abstained: 6
+====================================================================================================

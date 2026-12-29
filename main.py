@@ -28,20 +28,21 @@ for case in CASES:
 
         response = Claim.model_validate_json(result["response"])
 
+        if result["retries"] == 0:
+            ACCEPTED_ON_FIRST_TRY += 1
+        else:
+            ACCEPTED_AFTER_REPAIR += 1
+
         if response == Claim(**case["expected"]):
             CORRECT_ACCEPTS += 1
-
-            if result["retries"] == 0:
-                ACCEPTED_ON_FIRST_TRY += 1
-
-            else:
-                ACCEPTED_AFTER_REPAIR += 1
+        else:
+            INCORRECT_ACCEPTS += 1
 
     elif result["status"] == "ACCEPT" and case["expected"] is None:
 
         INCORRECT_ACCEPTS += 1
 
-    elif result["status"] == "ABSTAIN" and case["expected"] is None:
+    elif result["status"] == "ABSTAIN":
 
         ABSTAINED += 1
 
