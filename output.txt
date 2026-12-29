@@ -384,7 +384,7 @@ ID: 20	Status: ACCEPT	Retries: 0
 Total test cases: 20
 Correct Accepts: 11
 Incorrect Accepts: 3
-Accepted on First Try: 12
+Accepted on First Try: 13
 Accepted After Repair: 1
 Abstained: 6
 ====================================================================================================

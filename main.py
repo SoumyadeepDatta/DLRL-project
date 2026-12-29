@@ -24,23 +24,19 @@ for case in CASES:
 
     result = run(case["email"])
 
-    if result["status"] == "ACCEPT" and case["expected"] is not None:
-
-        response = Claim.model_validate_json(result["response"])
+    if result["status"] == "ACCEPT":
 
         if result["retries"] == 0:
             ACCEPTED_ON_FIRST_TRY += 1
         else:
             ACCEPTED_AFTER_REPAIR += 1
 
-        if response == Claim(**case["expected"]):
+        response = Claim.model_validate_json(result["response"])
+
+        if case["expected"] is not None and response == Claim(**case["expected"]):
             CORRECT_ACCEPTS += 1
         else:
             INCORRECT_ACCEPTS += 1
-
-    elif result["status"] == "ACCEPT" and case["expected"] is None:
-
-        INCORRECT_ACCEPTS += 1
 
     elif result["status"] == "ABSTAIN":
 

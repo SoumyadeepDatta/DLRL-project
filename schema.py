@@ -3,7 +3,7 @@ from enum import StrEnum
 
 """
 policy_number	POL- followed by 6 digits	Field(pattern=...); in regex, \\d{6} means 6 digits
-claim_type	    only auto, home or travel	Literal, from typing
+claim_type	    only auto, property or life -	Literal, from typing
 incident_date	a date	date, from datetime
 reported_date	a date	same
 claim_amount	a number above 0	same idea as age, but float
